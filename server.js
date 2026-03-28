@@ -10,7 +10,7 @@ const app = express();
 
 /* ─── Middleware ─────────────────────────────────────────────────────────── */
 app.use(cors({
-  origin: [config.CLIENT_URL, "http://localhost:5173", "http://localhost:3000", "https://unishop.vercel.app"],
+  origin: [config.CLIENT_URL, "http://localhost:5173", "http://localhost:3000", "https://uni-shop-frontend-ngli.vercel.app/"],
   credentials: true,
   methods: ["GET","POST","PUT","DELETE","PATCH","OPTIONS"],
   allowedHeaders: ["Content-Type","Authorization"],
